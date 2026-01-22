@@ -18,12 +18,12 @@ function sendVerificationCode($email, $code)
 {
     try {
         $mailer = new Mailer(
-            'smtp.gmail.com',
-            587,
-            'culeks.here@gmail.com',
-            'elck jgub honm vsop',
-            'culeks.here@gmail.com',
-            'TransitX'
+            config::SMTP_HOST,
+            config::SMTP_PORT,
+            config::SMTP_USER,
+            config::SMTP_PASSWORD,
+            config::SMTP_FROM_EMAIL,
+            config::SMTP_FROM_NAME
         );
         $mailer->setDebug(true); // Enable debug mode
 
