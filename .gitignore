@@ -1,0 +1,20 @@
+# Secrets
+View/FrontOffice/user/google_oauth_config.php
+config.php
+*.env
+
+# System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE Files
+.vscode/
+.idea/
+*.swp
+
+# External Libraries
+View/FrontOffice/covoiturage/assets/PHPMailer/
+View/BackOffice/reclamations/assets/PDFgen/
+View/assets/fpdf186/
+View/assets/vendor/

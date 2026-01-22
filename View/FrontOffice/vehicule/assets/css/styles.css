@@ -1,0 +1,928 @@
+/* Covoiturage Module Specific Styles */
+
+.covoiturage-hero {
+  height: 50vh;
+  background-image: linear-gradient(rgba(233, 245, 238, 0.9), rgba(241, 247, 245 ,0.9)),
+    url("/placeholder.svg?height=800&width=1600");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+.covoiturage-hero .hero-content {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.covoiturage-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.covoiturage-hero p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+/* Search Section */
+.search-section {
+  padding: 3rem 5%;
+  background-color: var(--gray-light);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.search-section h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: var(--secondary-1);
+}
+
+.search-container {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+.search-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Create Ride Section */
+.create-ride-section {
+  padding: 3rem 5%;
+  background-color: var(--gray-light);
+}
+
+
+
+.create-ride-section h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: var(--secondary-1);
+}
+
+
+.create-ride-container {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.create-ride-form {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end; /* pushes buttons to the right */
+  gap: 10px; /* space between buttons */
+  margin-top: 20px; /* optional: adds space above buttons */
+}
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  color: #1f4f65;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 0.8rem;
+  border: 1px solid var(--gray);
+  border-radius: 4px;
+}
+
+.form-group input[type="file"] {
+  display: block;
+  width: 100%;
+  padding: 0.5rem 0;
+  font-size: 1rem;
+  color: #1f4f65;
+  background: #ffffff;
+  border: 1px solid var(--gray, #ccc);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.form-group input[type="file"]:focus {
+  outline: none;
+  border-color: var(--primary, #1f4f65);
+   box-shadow: 0 4px 16px rgba(31, 79, 101, 0.18); /* stronger shadow on focus */
+  background: #ffffff;
+}
+
+/* Optional: Custom file input label for better UX */
+.form-group input[type="file"]::-webkit-file-upload-button {
+  background: var(--primary, #1f4f65);
+  color: #fff;
+  border: none;
+  padding: 0.5rem 1.2rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.form-group input[type="file"]:hover::-webkit-file-upload-button {
+  background: #86b391;
+}
+
+.form-group input[type="file"]::file-selector-button {
+  background: var(--primary, #1f4f65);
+  color: #fff;
+  border: none;
+  padding: 0.5rem 1.2rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.form-group input[type="file"]:hover::file-selector-button {
+  background: #86b391;
+   box-shadow: 0 4px 16px rgba(31, 79, 101, 0.18); /* stronger shadow on focus */
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.search-form button {
+  grid-column: 1 / -1;
+  padding: 1rem;
+  margin-top: 1rem;
+}
+
+/* Popular Routes */
+.popular-routes {
+  padding: 5rem 5%;
+}
+
+.popular-routes h2 {
+  text-align: center;
+  margin-bottom: 3rem;
+  color: var(--secondary-1);
+}
+.route-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.route-card {
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  display: grid;
+  grid-template-columns: 2fr 2fr 1fr auto;
+  align-items: center;
+  gap: 1.5rem;
+  transition: 
+    box-shadow 0.3s ease, 
+    border 0.3s ease, 
+    transform 0.3s cubic-bezier(.4,2,.6,1);
+  position: relative;
+  overflow: hidden;
+  border: 1.5px solid #eaf4ed; /* Subtle border for better separation */
+}
+
+.route-card:hover {
+  transform: translateY(-4px) scale(1.015);
+  box-shadow: 0 10px 25px rgba(151, 195, 162, 0.18);
+  border: 2px solid #97c3a2; /* More visible border on hover */
+}
+
+.route-card::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 6px;
+  height: 100%;
+  background: linear-gradient(to bottom, var(--primary), var(--secondary-1));
+  opacity: 0.8;
+}
+.route-cities {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-top: 0;
+}
+
+.departure,
+.arrival {
+  color: var(--secondary-1);
+}
+
+
+.route-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  padding-left: 0.5rem;
+}
+
+.departure-date,
+.available-seats {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #666;
+}
+
+.departure-date i,
+.available-seats i {
+  color: var(--primary);
+}
+
+.price {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.driver-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.driver-img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.driver-rating {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.9rem;
+}
+
+.driver-rating i {
+  color: var(--highlight);
+}
+
+/* How It Works */
+.how-it-works {
+  padding: 5rem 5%;
+  text-align: center;
+}
+
+.how-it-works h2 {
+  margin-bottom: 3rem;
+  color: var(--secondary-1);
+}
+
+.steps-container {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.step {
+  flex: 1;
+  max-width: 300px;
+}
+
+.step-icon {
+  font-size: 2.5rem;
+  color: var(--primary);
+  margin-bottom: 1.5rem;
+}
+
+.step h3 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  color: var(--secondary-1);
+}
+
+.step p {
+  color: #666;
+}
+
+/* Benefits */
+.benefits {
+  padding: 5rem 5%;
+  background-color: var(--gray-light);
+  text-align: center;
+}
+
+.benefits h2 {
+  margin-bottom: 3rem;
+  color: var(--secondary-1);
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.benefit-card {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+.benefit-card:hover {
+  transform: translateY(-10px);
+}
+
+.benefit-icon {
+  font-size: 2.5rem;
+  color: var(--primary);
+  margin-bottom: 1.5rem;
+}
+
+.benefit-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  color: var(--secondary-1);
+}
+
+.benefit-card p {
+  color: #666;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .route-card {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto;
+  }
+
+  .driver-info {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+    flex-direction: row;
+    justify-content: flex-start;
+  }
+
+  .route-card .btn {
+    grid-column: 2 / 3;
+    grid-row: 2 / 3;
+    justify-self: end;
+  }
+
+  .steps-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .covoiturage-hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .route-card {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto auto;
+    gap: 1rem;
+  }
+
+  .route-details {
+    grid-row: 2 / 3;
+  }
+
+  .driver-info {
+    grid-column: 1 / 2;
+    grid-row: 3 / 4;
+    flex-direction: row;
+    justify-content: flex-start;
+  }
+
+  .route-card .btn {
+    grid-column: 1 / 2;
+    grid-row: 4 / 5;
+    width: 100%;
+  }
+}
+
+@media (max-width: 576px) {
+  .search-form {
+    grid-template-columns: 1fr;
+  }
+}
+
+.error-message {
+  color: red;
+  font-size: 0.9em;
+  margin-top: 5px;
+  display: block;
+}
+/* Stylish Comments Modal */
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: none; /* default hidden */
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  background: rgba(31, 79, 101, 0.18);
+  transition: opacity 0.3s ease;
+}
+
+.modal.active {
+  display: flex;
+  opacity: 1;
+}
+
+
+.modal-content {
+  background: #f8fafc;
+  border-radius: 18px;
+  box-shadow: 0 8px 32px rgba(31, 79, 101, 0.13);
+  max-width: 600px;
+  width: 100%;
+  margin: auto;
+  padding: 0;
+  overflow: hidden;
+  animation: modalPop 0.25s cubic-bezier(.4, 2, .6, 1) both;
+  display: flex;
+  flex-direction: column;
+  max-height: 90vh; /* Ensures modal doesn't exceed viewport */
+}
+
+/* Animate modal appearance */
+@keyframes modalPop {
+  from {
+    transform: scale(0.95);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.modal-header, .modal-headerr {
+  background: linear-gradient(90deg, #4d7aa3 0%, #86b391 100%);
+  color: #fff;
+  padding: 1.2rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.modal-header h2, .modal-headerr h2 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin: 0;
+  color: #fff;
+}
+
+.close-modal,
+.close-delete-modal {
+  font-size: 1.4rem;
+  font-weight: bold;
+  background: none;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  transition: color 0.2s;
+  position: absolute;
+  top: 10px;
+  right: 15px;
+}
+
+.close-modal:hover,
+.close-delete-modal:hover {
+  color: #222;
+}
+
+.modal-body {
+  padding: 2rem 1.5rem 1.5rem 1.5rem;
+  background: #f8fafc;
+  overflow-y: auto;
+  flex-grow: 1;
+  scrollbar-width: thin;
+  scrollbar-color: #b2c7d9 #eaf3f7;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* WebKit custom scrollbar */
+.modal-body::-webkit-scrollbar {
+  width: 8px;
+  background: #eaf3f7;
+  border-radius: 8px;
+}
+
+.modal-body::-webkit-scrollbar-thumb {
+  background: #b2c7d9;
+  border-radius: 8px;
+}
+
+
+/* Buttons */
+
+.btn.edit {
+  background-color: var(--primary);
+  color: white;
+  box-shadow: 0 4px 15px rgba(151, 195, 162, 0.4);
+}
+
+.btn.edit:hover {
+  background-color: #86b391;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(151, 195, 162, 0.6);
+}
+
+.btn-secondary {
+  padding: 7.5px 18px;
+  border-radius: 40px;
+  font-size: 14px;
+  background-color: var(--primary);
+  color: white;
+  box-shadow: 0 4px 15px rgba(151, 195, 162, 0.4);
+}
+
+.btn-secondary:hover {
+  padding: 7.5px 18px;
+  border-radius: 40px;
+  font-size: 14px;
+  background-color: #86b391;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(151, 195, 162, 0.6);
+}
+
+.btn.delete {
+  background-color: transparent;
+  border: 2px solid var(--primary);
+  color: var(--primary);
+}
+
+.btn.delete:hover {
+  background-color: var(--primary);
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(151, 195, 162, 0.4);
+}
+
+.btn-block {
+  width: 100%;
+}
+
+
+
+.action-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 
+    background-color 0.3s ease, 
+    color 0.3s ease, 
+    transform 0.2s ease, 
+    box-shadow 0.3s ease;
+}
+
+/* View button */
+.btn.view {
+  background-color: rgba(23, 162, 184, 0.15);
+  color: var(--info);
+}
+.btn.view:hover {
+  background-color: rgba(23, 162, 184, 0.25);
+  box-shadow: 0 4px 8px rgba(23, 162, 184, 0.3);
+  transform: translateY(-2px);
+}
+
+/* Edit button */
+.btn.edit {
+  background-color: #97c3a2;
+  color: #ffffff;
+}
+.btn.edit:hover {
+  background-color: #82b391;
+  box-shadow: 0 4px 8px rgba(151, 195, 162, 0.4);
+  transform: translateY(-2px);
+}
+
+/* Delete button */
+.btn.delete {
+  background-color: #1f4f65;
+  color: #f9d86d;
+}
+.btn.delete:hover {
+  background-color: #183b4c;
+  box-shadow: 0 4px 8px rgba(31, 79, 101, 0.4);
+  transform: translateY(-2px);
+}
+
+/* Animations */
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+/* Modal Buttons */
+.modal-buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin: 0 20px 20px;
+  flex-wrap: wrap;
+}
+
+.modal-buttons .btn {
+  padding: 8px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 90px;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.modal-buttons .btn::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  transition: left 0.5s;
+}
+
+.modal-buttons .btn:hover::before {
+  left: 100%;
+}
+
+.modal-buttons .btn-primary {
+  background: linear-gradient(135deg, #4d7aa3, #86b391);
+  color: white;
+  box-shadow: 0 4px 16px rgba(77, 122, 163, 0.3);
+}
+
+.modal-buttons .btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(77, 122, 163, 0.4);
+}
+
+.modal-buttons .btn-secondary {
+  background: rgba(108, 117, 125, 0.1);
+  color: #6c757d;
+  border: 2px solid rgba(108, 117, 125, 0.2);
+  backdrop-filter: blur(10px);
+}
+
+.modal-buttons .btn-secondary:hover {
+  background: rgba(108, 117, 125, 0.2);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px rgba(108, 117, 125, 0.2);
+}
+
+.modal-buttons .btn:active {
+  transform: translateY(0);
+}
+
+.modal-buttons .btn i {
+  margin-right: 0;
+  font-size: 1.1em;
+}
+/* Modal header */
+.modal-header,
+.modal-headerr {
+  background: linear-gradient(135deg, #4d7aa3 0%, #86b391 50%, #4d7aa3 100%);
+  background-size: 200% 200%;
+  animation: gradientShift 6s ease infinite;
+  color: #fff;
+  padding: 24px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.modal-header h2,
+.modal-headerr h2 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* Close button (unified) */
+.close-modal {
+  font-size: 1.4rem;
+  font-weight: bold;
+  background: none;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  transition: color 0.2s;
+  position: absolute;
+  top: 10px;
+  right: 15px;
+}
+
+.close-modal:hover {
+  color: #222;
+}
+/* Modal overlay centering */
+.modal {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100vw; height: 100vh;
+  background: rgba(31, 79, 101, 0.18);
+  z-index: 1000;
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+.modal.active { display: flex; }
+
+/* Modal content */
+.modal-content {
+  background: #f8fafc;
+  border-radius: 18px;
+  box-shadow: 0 8px 32px rgba(31, 79, 101, 0.13);
+  width: 95%;
+  max-width: 600px;
+  margin: auto;
+  padding: 0;
+  overflow: hidden;
+  animation: modalPop 0.25s cubic-bezier(.4, 2, .6, 1) both;
+  display: flex;
+  flex-direction: column;
+}
+
+.close-modal {
+  font-size: 1.4rem;
+  font-weight: bold;
+  background: none;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  transition: color 0.2s;
+  position: absolute;
+  top: 10px;
+  right: 15px;
+}
+.close-modal:hover { color: #222; }
+
+/* Modal body */
+.modal-body {
+  padding: 2rem 1.5rem 1.5rem 1.5rem;
+  background: #f8fafc;
+  overflow-y: auto;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+
+.delete-modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(3px);
+  overflow-y: auto;
+  padding: 60px 20px;
+  transition: opacity 0.3s ease;
+}
+
+.delete-modal.show {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.delete-modal-content {
+  background-color: #fff;
+  margin: auto;
+  padding: 30px 40px;
+  border-radius: 12px;
+  max-width: 700px;
+  width: 100%;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  position: relative;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  color: #999;
+  font-size: 24px;
+  font-weight: bold;
+  border: none;
+  background: none;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.close-btn:hover,
+.close-btn:focus {
+  color: var(--primary-dark);
+}
+
+.delete-modal-header h2 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: var(--primary);
+}
+
+.delete-modal-body {
+  font-size: 1rem;
+  color: #444;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}

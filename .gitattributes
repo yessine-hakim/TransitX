@@ -1,0 +1,7 @@
+# Mark vendor directories to exclude them from GitHub language stats
+View/assets/vendor/** linguist-vendored
+View/assets/PHPMailer/** linguist-vendored
+View/assets/fpdf186/** linguist-vendored
+
+# Ensure consistent line endings
+* text=auto
